@@ -1,9 +1,26 @@
-# Arabex Translator Assessment (TAT)
+# Miqyas by Arabex (مقياس)
 
-A free, self-paced assessment for aspiring **English ⇄ Arabic translators**, built by
-[Arabex International](https://www.arabexinternational.com).
+**Miqyas by Arabex — Arabic Translator Assessment.** A free self-assessment for
+translators, built by [Arabex International](https://www.arabexinternational.com).
+Arabex works from Arabic into any language and from any language into Arabic, so
+Miqyas is Arabic-centred and grows one language pair ("track") at a time.
 
-**Live:** https://arabexinternational.com/tat/
+**First track live: English ⇄ Arabic. More language pairs coming soon.**
+
+**Live:** https://arabexinternational.com/tat/ (the `/tat/` path is kept on purpose, because it is already indexed)
+
+Miqyas is a free self-assessment tool and not an official certification.
+
+## Tracks
+
+- **Arabic Core** (planned): pure Arabic grammar, vocabulary, and legal/Islamic
+  terminology, shared by every language pair.
+- **English ⇄ Arabic** (live): the current question bank.
+
+In the code, `TRACKS` and `ACTIVE_TRACK` set which questions are shown. A question
+without a `track` field belongs to `en-ar`. Questions marked `"track": "ar-core"` appear
+in every pair. To add a pair, give its questions a new track id (for example `fr-ar`)
+and add it to `TRACKS`.
 
 ## What it does
 
@@ -36,7 +53,7 @@ register, with no country-specific bias.
 - **Quick start:** 10 easy questions across all domains, untimed (about 3 minutes).
 - **Topic practice:** one domain at a chosen difficulty, untimed.
 - **Mixed exam:** 20 random questions across all domains, one minute each.
-- **Glossary:** browse and search the verified English–Arabic terms.
+- **Glossary:** browse and search the verified English ⇄ Arabic terms.
 - **My progress:** a chart of recent scores, accuracy by domain, levels and badges,
   all kept in the candidate's own browser.
 - **Word of the day:** one glossary term on the home page, changing daily.
