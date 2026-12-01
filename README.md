@@ -7,7 +7,7 @@ Miqyas is Arabic-centred and grows one language pair ("track") at a time.
 
 **First track live: English ⇄ Arabic. More language pairs coming soon.**
 
-**Live:** https://arabexinternational.com/miqyas/ (the `/tat/` path is kept on purpose, because it is already indexed)
+**Live:** https://arabexinternational.com/miqyas/ (moved from /tat/ in December 2026)
 
 Miqyas is a free self-assessment tool and not an official certification.
 

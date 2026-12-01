@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Arabex Modern Arabic Translation Test Bank",
-    "description": "Question bank for assessing aspiring EN<->AR translators. Verified Modern Standard Arabic (pan-Arab, no country-specific bias).",
+    "title": "Miqyas by Arabex — Arabic Translator Assessment: Question Bank",
+    "description": "Question bank for Miqyas by Arabex (مقياس), an Arabic-centred translator assessment. First track: English ⇄ Arabic. Verified Modern Standard Arabic (pan-Arab, no country-specific bias).",
     "version": "1.0",
     "levels": [
       "easy",
