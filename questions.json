@@ -27631,7 +27631,7 @@
       "domain": "medical",
       "domain_label": "Medical",
       "type": "term_ar_en",
-      "question": "ما الترجمة الإنجليزية الصحيحة للمصطلح: «وظائف الكبد»؟",
+      "question": "ما الترجمة الإنجليزية الصحيحة للمصطلح: «اختبار وظائف الكبد»؟",
       "options": [
         "Nerve",
         "Bronchitis",
@@ -27640,7 +27640,7 @@
       ],
       "answer_index": 2,
       "answer": "Liver Function Test",
-      "explanation": "«وظائف الكبد» = Liver Function Test."
+      "explanation": "«اختبار وظائف الكبد» = Liver Function Test."
     },
     {
       "id": "Q01624",
@@ -59592,9 +59592,9 @@
       ],
       "answer_index": 0,
       "answer": "حكمت المحكمة على المدّعى عليه بالسجن سنتين.",
-      "explanation": "Option 1 preserves the formal legal register and the correct term المدّعى عليه with accurate structure. The others drop register, misname the party, or paraphrase loosely.",
+      "explanation": "«حكمت المحكمة على المدّعى عليه بالسجن سنتين» keeps the formal legal register, the correct party term and an accurate structure. The others are colloquial, call the party «الرجل» or «المتهم», or paraphrase loosely.",
       "question_ar": "أفضل ترجمة لـ: «The court sentenced the defendant to two years of imprisonment.»",
-      "explanation_ar": "الخيار 1 يحافظ على الأسلوب القانوني الرسمي وعلى المصطلح الصحيح «المدّعى عليه» ببنية دقيقة، والخيارات الأخرى تُسقط الأسلوب أو تخطئ في تسمية الطرف أو تتصرف في المعنى."
+      "explanation_ar": "«حكمت المحكمة على المدّعى عليه بالسجن سنتين» تحافظ على الأسلوب القانوني والمصطلح الصحيح والبنية الدقيقة، والبقية عامية أو تسمّي الطرف «الرجل» أو «المتهم» أو تتصرف في المعنى."
     },
     {
       "id": "Q03500",
@@ -59611,9 +59611,9 @@
       ],
       "answer_index": 1,
       "answer": "القرار قابل للاستئناف خلال خمسة عشر يوماً من تاريخ صدوره.",
-      "explanation": "Option 2 uses the precise legal collocation قابل للاستئناف and correctly anchors the period to تاريخ صدوره (date of issuance). Others are imprecise or lose the issuance reference.",
+      "explanation": "«قابل للاستئناف خلال خمسة عشر يوماً من تاريخ صدوره» uses the precise legal collocation and anchors the period to the date of issuance. «الاعتراض» is imprecise, «ممكن يتغير» is colloquial, and «بعد خمسة عشر يوم» changes the period.",
       "question_ar": "أفضل ترجمة لـ: «The decision is subject to appeal within fifteen days of issuance.»",
-      "explanation_ar": "الخيار 2 يستعمل التلازم القانوني الدقيق «قابل للاستئناف» ويربط المدة بتاريخ صدوره بدقة، والبقية غير دقيقة أو تُسقط الإشارة إلى تاريخ الصدور."
+      "explanation_ar": "«قابل للاستئناف خلال خمسة عشر يومًا من تاريخ صدوره» تستعمل التلازم القانوني الدقيق وتربط المدة بتاريخ الصدور. «الاعتراض» غير دقيق، و«ممكن يتغير» عامية، و«بعد خمسة عشر يوم» تغيّر المدة."
     },
     {
       "id": "Q03501",
@@ -59712,9 +59712,9 @@
       ],
       "answer_index": 1,
       "answer": "يُؤخذ الدواء على معدة فارغة.",
-      "explanation": "«على معدة فارغة» is the standard clinical phrasing. Option 1 states the opposite, and the others are colloquial or inaccurate.",
+      "explanation": "«على معدة فارغة» is the standard clinical phrasing. «مع الطعام» and «بعد الأكل مباشرة» state the opposite, and «وأنت جوعان» is colloquial.",
       "question_ar": "أفضل ترجمة للتعليمات: «Take the medicine on an empty stomach.»",
-      "explanation_ar": "«على معدة فارغة» هي الصيغة الطبية المعتادة. الخيار 1 يقول العكس، والبقية عامية أو غير دقيقة."
+      "explanation_ar": "«على معدة فارغة» هي الصيغة الطبية المعتادة. «مع الطعام» و«بعد الأكل مباشرة» تقولان العكس، و«وأنت جوعان» عامية."
     },
     {
       "id": "Q03506",
@@ -59889,9 +59889,9 @@
       ],
       "answer_index": 1,
       "answer": "استشر طبيبك قبل الاستعمال.",
-      "explanation": "«استشر طبيبك قبل الاستعمال» is the standard, correctly-sequenced label wording. Option 4 reverses the timing (after use).",
+      "explanation": "«استشر طبيبك قبل الاستعمال» is the standard, correctly sequenced label wording. «راجع الطبيب بعد الاستخدام» reverses the timing; the others are colloquial.",
       "question_ar": "أفضل ترجمة لتعليمات العبوة: «Consult your doctor before use.»",
-      "explanation_ar": "«استشر طبيبك قبل الاستعمال» هي الصيغة المعتادة بالترتيب الصحيح، والخيار 4 يعكس التوقيت (بعد الاستعمال)."
+      "explanation_ar": "«استشر طبيبك قبل الاستعمال» هي الصيغة المعتادة بالترتيب الصحيح. «راجع الطبيب بعد الاستخدام» تعكس التوقيت، والبقية عامية."
     },
     {
       "id": "Q03515",
@@ -59927,9 +59927,9 @@
       ],
       "answer_index": 1,
       "answer": "يخضع هذا الاتفاق لقوانين الدولة.",
-      "explanation": "«يخضع ... لقوانين الدولة» is the standard governing-law collocation. Option 3 is loose, and دساتير (constitutions) is the wrong register for ordinary statute.",
+      "explanation": "«يخضع ... لقوانين الدولة» is the standard governing-law collocation. «يتبع الدولة في قوانينها» is loose, and «دساتير» (constitutions) is the wrong term for ordinary statute.",
       "question_ar": "أفضل ترجمة لبند العقد: «This agreement shall be governed by the laws of the State.»",
-      "explanation_ar": "«يخضع ... لقوانين الدولة» هو التلازم المعتاد لبند القانون الواجب التطبيق. الخيار 3 فضفاض، و«دساتير» مستوى خطأ للتشريع العادي."
+      "explanation_ar": "«يخضع ... لقوانين الدولة» هو التلازم المعتاد لبند القانون الواجب التطبيق. «يتبع الدولة في قوانينها» فضفاضة، و«دساتير» مصطلح خطأ للتشريع العادي."
     },
     {
       "id": "Q03517",
@@ -60104,9 +60104,9 @@
       ],
       "answer_index": 1,
       "answer": "تُصدَر هذه الشهادة بناءً على طلب صاحب الشأن دون أدنى مسؤولية على الجهة المُصدِرة.",
-      "explanation": "Option 2 keeps the formal register and the fixed phrases صاحب الشأن / دون أدنى مسؤولية / الجهة المُصدِرة. The others drop register or use imprecise terms.",
+      "explanation": "The correct rendering keeps the formal register and the fixed phrases صاحب الشأن / دون أدنى مسؤولية / الجهة المُصدِرة. The others drop the register («ما في مسؤولية») or use imprecise terms («المكتب», «الإدارة»).",
       "question_ar": "أفضل ترجمة للعبارة الثابتة: «This certificate is issued at the request of the applicant without any liability on the issuing authority.»",
-      "explanation_ar": "الخيار 2 يحافظ على الأسلوب الرسمي والعبارات الثابتة «صاحب الشأن / دون أدنى مسؤولية / الجهة المُصدِرة»، والبقية تُسقط الأسلوب أو تستعمل مصطلحات غير دقيقة."
+      "explanation_ar": "الترجمة الصحيحة تحافظ على الأسلوب الرسمي والعبارات الثابتة «صاحب الشأن / دون أدنى مسؤولية / الجهة المُصدِرة». والبقية تُسقط الأسلوب («ما في مسؤولية») أو تستعمل مصطلحات غير دقيقة («المكتب»، «الإدارة»)."
     },
     {
       "id": "Q03526",
@@ -60249,9 +60249,9 @@
       ],
       "answer_index": 1,
       "answer": "تناول قرصاً واحداً مرتين يومياً بعد الطعام لمدة سبعة أيام.",
-      "explanation": "Only option 2 preserves every clinical value: one tablet, twice daily, after meals, seven days. Option 1 changes frequency and timing; option 4 changes the dose — dangerous mistranslations.",
+      "explanation": "Only «قرصاً واحداً مرتين يومياً بعد الطعام لمدة سبعة أيام» keeps every clinical value: one tablet, twice daily, after meals, seven days. The others change the frequency, the timing or the dose — dangerous mistranslations.",
       "question_ar": "أفضل ترجمة لـ: «Take one tablet twice daily after meals for seven days.»",
-      "explanation_ar": "الخيار 2 وحده يحفظ كل القيم العلاجية: قرص واحد، مرتين يوميًا، بعد الوجبات، سبعة أيام. الخيار 1 يغيّر التكرار والتوقيت، والخيار 4 يغيّر الجرعة — أخطاء خطيرة."
+      "explanation_ar": "وحدها «قرصًا واحدًا مرتين يوميًا بعد الطعام لمدة سبعة أيام» تحفظ كل القيم العلاجية: قرص واحد، مرتين يوميًا، بعد الطعام، سبعة أيام. والبقية تغيّر التكرار أو التوقيت أو الجرعة — أخطاء خطيرة."
     },
     {
       "id": "Q03533",
@@ -60325,9 +60325,9 @@
       ],
       "answer_index": 1,
       "answer": "النتائج ضمن الحدود الطبيعية.",
-      "explanation": "«ضمن الحدود الطبيعية» is the standard laboratory phrasing. “Good” is vague, “normal limits” ≠ عادية, and option 4 over-asserts beyond the source.",
+      "explanation": "«ضمن الحدود الطبيعية» is the standard laboratory phrasing. «جيدة» is vague, «normal limits» is not «عادية», and «طبيعية تماماً بلا استثناء» over-asserts beyond the source.",
       "question_ar": "ملاحظة مختبر: “Results within normal limits.” أفضل مقابل عربي:",
-      "explanation_ar": "«ضمن الحدود الطبيعية» هي الصيغة المخبرية المعتادة. «جيدة» مبهمة، و«normal limits» ليست «عادية»، والخيار 4 يبالغ فيما لم يقله الأصل."
+      "explanation_ar": "«ضمن الحدود الطبيعية» هي الصيغة المخبرية المعتادة. «جيدة» مبهمة، و«normal limits» ليست «عادية»، و«طبيعية تمامًا بلا استثناء» تبالغ فيما لم يقله الأصل."
     },
     {
       "id": "Q03537",
@@ -60388,9 +60388,9 @@
       ],
       "answer_index": 1,
       "answer": "تم قبولها في درجة بكالوريوس العلوم.",
-      "explanation": "Gender agreement is obligatory: for a female graduate it is قبولها, not قبوله. Option 1 has the wrong gender; the others drop the formal degree phrasing.",
+      "explanation": "Gender agreement is obligatory: for a female graduate it is قبولها, not قبوله. The others drop the formal degree phrasing.",
       "question_ar": "لخرّيجة، أفضل ترجمة لـ “She was admitted to the degree of Bachelor of Science”:",
-      "explanation_ar": "مطابقة الجنس واجبة: للخرّيجة «قبولها» لا «قبوله». الخيار 1 بجنس خطأ، والبقية تُسقط صيغة منح الدرجة الرسمية."
+      "explanation_ar": "مطابقة الجنس واجبة: للخرّيجة «قبولها» لا «قبوله». والبقية تُسقط صيغة منح الدرجة الرسمية."
     },
     {
       "id": "Q03540",
@@ -60470,9 +60470,9 @@
       ],
       "answer_index": 1,
       "answer": "استوفى بنجاح جميع متطلبات الحصول على الدرجة.",
-      "explanation": "«استوفى جميع متطلبات الحصول على الدرجة» is the precise, formal degree-conferral wording. The others are loose or (option 4) weaken “all” to “nearly.”",
+      "explanation": "«استوفى جميع متطلبات الحصول على الدرجة» is the precise, formal degree-conferral wording. The others are loose, or («تقريباً») weaken “all” to “nearly”.",
       "question_ar": "أفضل ترجمة لـ “He has successfully fulfilled all the requirements for the degree.”",
-      "explanation_ar": "«استوفى جميع متطلبات الحصول على الدرجة» هي الصيغة الرسمية الدقيقة لمنح الدرجة، والبقية فضفاضة أو (الخيار 4) تُضعف «all» إلى «تقريبًا»."
+      "explanation_ar": "«استوفى جميع متطلبات الحصول على الدرجة» هي الصيغة الرسمية الدقيقة، والبقية فضفاضة أو تُضعف «all» إلى «تقريبًا»."
     },
     {
       "id": "Q03544",
@@ -60584,9 +60584,9 @@
       ],
       "answer_index": 1,
       "answer": "يظل هذا العرض ساري المفعول لمدة ثلاثين (30) يوماً من تاريخ الإصدار.",
-      "explanation": "Option 2 keeps the formal ساري المفعول, the numeral in both words and digits as in the source, and تاريخ الإصدار. The others lose register or precision.",
+      "explanation": "The correct rendering keeps the formal ساري المفعول, the number in words and digits as in the source, and تاريخ الإصدار. The others lose register or precision (e.g. «شهر», «جيداً»).",
       "question_ar": "أفضل ترجمة لـ “This offer shall remain valid for thirty (30) days from the date of issue.”",
-      "explanation_ar": "الخيار 2 يحفظ «ساري المفعول» الرسمية، والعدد بالحروف والأرقام كما في الأصل، و«تاريخ الإصدار». والبقية تُفقد الأسلوب أو الدقة."
+      "explanation_ar": "الترجمة الصحيحة تحفظ «ساري المفعول» والعدد بالحروف والأرقام كما في الأصل و«تاريخ الإصدار». والبقية تُفقد الأسلوب أو الدقة (مثل «شهر»، «جيدًا»)."
     },
     {
       "id": "Q03550",
@@ -60780,9 +60780,9 @@
       ],
       "answer_index": 1,
       "answer": "أوقف الدواء إذا ظهر طفح جلدي.",
-      "explanation": "“Discontinue” = أوقف. Option 1 says the opposite (continue) and the others distort the instruction — dangerous in a medical text.",
+      "explanation": "“Discontinue” = أوقف. «استمر بالدواء» says the opposite, and the others distort the instruction — dangerous in a medical text.",
       "question_ar": "أفضل ترجمة لـ: «Discontinue the medication if a rash appears.»",
-      "explanation_ar": "«Discontinue» = أوقف. الخيار 1 يقول العكس (استمر)، والبقية تُحرّف التعليمات — خطر في نص طبي."
+      "explanation_ar": "«Discontinue» = أوقف. «استمر بالدواء» تقول العكس، والبقية تُحرّف التعليمات — خطر في نص طبي."
     },
     {
       "id": "Q03560",
@@ -60837,9 +60837,9 @@
       ],
       "answer_index": 1,
       "answer": "يُتوقّع أن تتخرّج العام المقبل.",
-      "explanation": "Gender agreement: a female subject takes تتخرّج. Option 1 has the wrong gender, and the others drop register or are colloquial.",
+      "explanation": "Gender agreement: a female subject takes تتخرّج. «يتخرّج» has the wrong gender, and the others are colloquial or change the meaning.",
       "question_ar": "لطالبة، أفضل ترجمة لـ “She is expected to graduate next year.”",
-      "explanation_ar": "مطابقة الجنس: الفاعل المؤنث يأخذ «تتخرّج». الخيار 1 بجنس خطأ، والبقية تُسقط الأسلوب أو عامية."
+      "explanation_ar": "مطابقة الجنس: الفاعل المؤنث يأخذ «تتخرّج». «يتخرّج» بجنس خطأ، والبقية عامية أو تغيّر المعنى."
     },
     {
       "id": "Q03563",
@@ -61880,9 +61880,9 @@
       ],
       "answer_index": 1,
       "answer": "يُشترط على الطالب المحافظة على معدل تراكمي لا يقل عن 2.0.",
-      "explanation": "Option 2 is precise and formal, preserving «لا يقل عن» and the exact figure 2.0.",
+      "explanation": "The correct rendering is precise and formal, keeping «لا يقل عن» and the exact figure 2.0. The others are colloquial or hedge («تقريباً»).",
       "question_ar": "أفضل ترجمة لـ: «The student is required to maintain a minimum GPA of 2.0.»",
-      "explanation_ar": "الخيار 2 دقيق ورسمي، يحفظ «لا يقل عن» والرقم 2.0 بالضبط."
+      "explanation_ar": "الترجمة الصحيحة دقيقة ورسمية تحفظ «لا يقل عن» والرقم 2.0 بالضبط، والبقية عامية أو تتحفّظ («تقريبًا»)."
     },
     {
       "id": "Q03616",
@@ -61962,9 +61962,9 @@
       ],
       "answer_index": 0,
       "answer": "نجح في مناقشة أطروحته للدكتوراه.",
-      "explanation": "«ناقش/دافع عن أطروحته» in the academic sense = مناقشة الأطروحة. Option 2 misreads “defend” as combat.",
+      "explanation": "«ناقش/دافع عن أطروحته» in the academic sense = مناقشة الأطروحة. «حارب عن بحثه» misreads “defend” as combat.",
       "question_ar": "أفضل ترجمة لـ: «He successfully defended his doctoral dissertation.»",
-      "explanation_ar": "«ناقش/دافع عن أطروحته» بالمعنى الأكاديمي = مناقشة الأطروحة. الخيار 2 يفهم «defend» بمعنى القتال."
+      "explanation_ar": "«ناقش/دافع عن أطروحته» بالمعنى الأكاديمي = مناقشة الأطروحة. أما «حارب عن بحثه» فتفهم «defend» بمعنى القتال."
     },
     {
       "id": "Q03620",
@@ -62405,9 +62405,9 @@
       ],
       "answer_index": 1,
       "answer": "اتفق الطرفان على ما يلي.",
-      "explanation": "«اتفق الطرفان على ما يلي» is correct (dual + formal). Option 1 also mis-inflects الطرفين as subject.",
+      "explanation": "«اتفق الطرفان على ما يلي» is correct (dual + formal). «الطرفين اتفقوا» also mis-inflects الطرفين as subject; the others are colloquial.",
       "question_ar": "ينص عقد رسميًا: “The parties agree as follows.” أفضل مقابل عربي:",
-      "explanation_ar": "«اتفق الطرفان على ما يلي» صحيحة (مثنى + أسلوب رسمي). والخيار 1 يُخطئ أيضًا في إعراب «الطرفين» فاعلًا."
+      "explanation_ar": "«اتفق الطرفان على ما يلي» صحيحة (مثنى + أسلوب رسمي). و«الطرفين اتفقوا» تُخطئ أيضًا في إعراب «الطرفين» فاعلًا، والبقية عامية."
     },
     {
       "id": "Q03643",
@@ -63176,9 +63176,9 @@
       ],
       "answer_index": 1,
       "answer": "لا توجد لدى المريض حساسية معروفة تجاه الأدوية.",
-      "explanation": "Option 2 is complete and precise («معروفة تجاه الأدوية»); the others drop “known/drug” or add hedging.",
+      "explanation": "The correct rendering is complete and precise («معروفة تجاه الأدوية»); the others drop “known”/“drug”, are colloquial, or add hedging («غالباً»).",
       "question_ar": "أفضل ترجمة لـ: «The patient has no known drug allergies.»",
-      "explanation_ar": "الخيار 2 كامل ودقيق («معروفة تجاه الأدوية»)، والبقية تُسقط «known/drug» أو تضيف تحفّظًا."
+      "explanation_ar": "الترجمة الصحيحة كاملة ودقيقة («معروفة تجاه الأدوية»)، والبقية تُسقط «known/drug» أو عامية أو تضيف تحفّظًا («غالبًا»)."
     },
     {
       "id": "Q03682",
@@ -63277,9 +63277,9 @@
       ],
       "answer_index": 1,
       "answer": "استوفت جميع متطلبات التخرج.",
-      "explanation": "«استوفت جميع متطلبات التخرج» is precise, formal, and correctly feminine; option 4 weakens “all.”",
+      "explanation": "«استوفت جميع متطلبات التخرج» is precise, formal and correctly feminine; «تقريباً» weakens “all”, and the others are colloquial.",
       "question_ar": "أفضل ترجمة لـ: «She fulfilled all graduation requirements.»",
-      "explanation_ar": "«استوفت جميع متطلبات التخرج» دقيقة ورسمية ومؤنثة صحيحًا؛ والخيار 4 يُضعف «all»."
+      "explanation_ar": "«استوفت جميع متطلبات التخرج» دقيقة ورسمية ومؤنثة صحيحًا؛ و«تقريبًا» تُضعف «all»، والبقية عامية."
     },
     {
       "id": "Q03687",
@@ -63435,9 +63435,9 @@
       ],
       "answer_index": 3,
       "answer": "رفضت المحكمة الاستئناف وأيّدت حكم محكمة الدرجة الأولى.",
-      "explanation": "“Dismiss an appeal” = رفض الاستئناف; “uphold a judgment” = أيّد الحكم. Option 1 reverses the outcome; صرف and رفع are literal calques.",
+      "explanation": "“Dismiss an appeal” = رفض الاستئناف; “uphold a judgment” = أيّد الحكم. «قبلت … وألغت» reverses the outcome; صرف and رفع are literal calques.",
       "question_ar": "أفضل ترجمة لـ: «The court dismissed the appeal and upheld the judgment of the Court of First Instance.»",
-      "explanation_ar": "«Dismiss an appeal» = رفض الاستئناف؛ و«uphold a judgment» = أيّد الحكم. أحد الخيارات يقلب النتيجة، و«صرف» و«رفع» ترجمتان حرفيتان."
+      "explanation_ar": "«Dismiss an appeal» = رفض الاستئناف؛ و«uphold a judgment» = أيّد الحكم. «قبلت … وألغت» تقلب النتيجة، و«صرف» و«رفع» ترجمتان حرفيتان."
     },
     {
       "id": "Q03695",
@@ -63511,9 +63511,9 @@
       ],
       "answer_index": 2,
       "answer": "The accused was sentenced in absentia to one year’s imprisonment.",
-      "explanation": "غيابيًا = in absentia (the accused was not present). Option 2 states the opposite; option 4 misreads سنة as the time of the judgment.",
+      "explanation": "غيابيًا = in absentia (the accused was not present). “in his presence” states the opposite; “judged a year ago” misreads سنة as the time of the judgment.",
       "question_ar": "أفضل ترجمة إنجليزية لـ: «حُكم على المتهم غيابيًا بالحبس سنة.»",
-      "explanation_ar": "«غيابيًا» = in absentia (لم يكن المتهم حاضرًا). أحد الخيارات يقول العكس، وآخر يفهم «سنة» زمنًا للحكم."
+      "explanation_ar": "«غيابيًا» = in absentia (لم يكن المتهم حاضرًا). “in his presence” تقول العكس، و“judged a year ago” تفهم «سنة» زمنًا للحكم."
     },
     {
       "id": "Q03699",
@@ -63530,9 +63530,9 @@
       ],
       "answer_index": 1,
       "answer": "أدّى الشاهد اليمين قبل الإدلاء بشهادته.",
-      "explanation": "“To be sworn in” = أدّى اليمين; “give testimony” = الإدلاء بالشهادة. Option 3 reads “sworn in” as appointed to office; option 4 reads “swear” as curse.",
+      "explanation": "“To be sworn in” = أدّى اليمين; “give testimony” = الإدلاء بالشهادة. «عُيِّن في منصبه» reads “sworn in” as appointed to office; «شتم» reads “swear” as curse; «بعد أن أدلى» changes the order.",
       "question_ar": "أفضل ترجمة لـ: «The witness was sworn in before giving testimony.»",
-      "explanation_ar": "«To be sworn in» = أدّى اليمين؛ و«give testimony» = الإدلاء بالشهادة. أحد الخيارات يفهمها تعيينًا في منصب، وآخر يفهم swear بمعنى الشتم."
+      "explanation_ar": "«To be sworn in» = أدّى اليمين؛ و«give testimony» = الإدلاء بالشهادة. «عُيِّن في منصبه» تفهمها تعيينًا، و«شتم» تفهم swear بمعنى الشتم، و«بعد أن أدلى» تغيّر الترتيب."
     },
     {
       "id": "Q03700",
@@ -63864,9 +63864,9 @@
       ],
       "answer_index": 1,
       "answer": "نشهد بأن المعلومات الواردة أدناه مستخرجة من السجل الأصلي للمواليد.",
-      "explanation": "“This is to certify that” = نشهد بأن; “given below” = الواردة أدناه; “taken from the record” = مستخرجة من السجل. Option 2 changes births to deaths.",
+      "explanation": "“This is to certify that” = نشهد بأن; “given below” = الواردة أدناه; “taken from the record” = مستخرجة من السجل. «للوفيات» changes births to deaths; the others are literal or loose.",
       "question_ar": "أفضل ترجمة لـ: «This is to certify that the information given below has been taken from the original record of births.»",
-      "explanation_ar": "«This is to certify that» = نشهد بأن؛ «given below» = الواردة أدناه؛ «taken from the record» = مستخرجة من السجل. وأحد الخيارات يحوّل المواليد إلى وفيات."
+      "explanation_ar": "«This is to certify that» = نشهد بأن؛ «given below» = الواردة أدناه؛ «taken from the record» = مستخرجة من السجل. «للوفيات» تحوّل المواليد إلى وفيات، والبقية حرفية أو فضفاضة."
     },
     {
       "id": "Q03716",
@@ -63902,9 +63902,9 @@
       ],
       "answer_index": 2,
       "answer": "يجب قيد اسم الطفل خلال سنة من تاريخ التسجيل.",
-      "explanation": "“Entered (in a register)” = قيد, not دخول. “Within one year of registration” — option 2 changes the deadline and option 3 changes the starting point.",
+      "explanation": "“Entered (in a register)” = قيد, not دخول. «بعد سنة» changes the deadline and «بعد الميلاد» changes the starting point; «لازم يكتبوا» is colloquial.",
       "question_ar": "أفضل ترجمة للملاحظة: «The child’s name must be entered within one year of the date of registration.»",
-      "explanation_ar": "«Entered» في السجل = «قيد» لا «دخول». والمدة «خلال سنة من تاريخ التسجيل»؛ وأحد الخيارات يغيّر المهلة وآخر يغيّر نقطة البداية."
+      "explanation_ar": "«Entered» في السجل = «قيد» لا «دخول». «بعد سنة» تغيّر المهلة، و«بعد الميلاد» تغيّر نقطة البداية، و«لازم يكتبوا» عامية."
     },
     {
       "id": "Q03718",
@@ -63912,18 +63912,18 @@
       "domain": "civil",
       "domain_label": "Civil & Official Documents",
       "type": "best_translation",
-      "question": "Best rendering of the closing line: «Issued under my hand and seal on the 11th day of November 2011.»",
+      "question": "Best rendering of the closing line: «Issued under my hand and seal on the 3rd day of March 2020.»",
       "options": [
-        "صدرت تحت يدي وختمي في اليوم الحادي عشر من نوفمبر 2011.",
-        "أصدرتها بخط يدي وطابعي في 11 نوفمبر 2011.",
-        "سُلِّمت إلى يدي مع الختم يوم 11 نوفمبر 2011.",
-        "صدرت تحت إشرافي في الحادي عشر من نوفمبر 2012."
+        "صدرت تحت يدي وختمي في اليوم الثالث من مارس 2020.",
+        "أصدرتها بخط يدي وطابعي في 3 مارس 2020.",
+        "سُلِّمت إلى يدي مع الختم يوم 3 مارس 2020.",
+        "صدرت تحت إشرافي في الثالث من مارس 2021."
       ],
       "answer_index": 0,
-      "answer": "صدرت تحت يدي وختمي في اليوم الحادي عشر من نوفمبر 2011.",
-      "explanation": "“Under my hand and seal” is a fixed formula: تحت يدي وختمي (signed and sealed by me). It does not mean handwritten or handed over.",
-      "question_ar": "أفضل ترجمة لسطر الختام: «Issued under my hand and seal on the 11th day of November 2011.»",
-      "explanation_ar": "«Under my hand and seal» صيغة ثابتة: «تحت يدي وختمي» (بتوقيعي وختمي)، لا «بخط يدي» ولا «سُلّمت إلى يدي»."
+      "answer": "صدرت تحت يدي وختمي في اليوم الثالث من مارس 2020.",
+      "explanation": "“Under my hand and seal” is a fixed formula: تحت يدي وختمي (signed and sealed by me). It does not mean handwritten or handed over, and the date must not change.",
+      "question_ar": "أفضل ترجمة لسطر الختام: «Issued under my hand and seal on the 3rd day of March 2020.»",
+      "explanation_ar": "«Under my hand and seal» صيغة ثابتة: «تحت يدي وختمي» (بتوقيعي وختمي)، لا «بخط يدي» ولا «سُلّمت إلى يدي»، ولا يجوز تغيير التاريخ."
     },
     {
       "id": "Q03719",
@@ -63940,9 +63940,9 @@
       ],
       "answer_index": 2,
       "answer": "We have no objection to his travelling.",
-      "explanation": "«لا مانع لدينا من …» is the standard No-Objection wording: “We have no objection to …”. Option 3 makes the writer the traveller.",
+      "explanation": "«لا مانع لدينا من …» is the standard No-Objection wording: “We have no objection to …”. “Nothing prevents us from travelling” makes the writer the traveller.",
       "question_ar": "أفضل ترجمة إنجليزية لـ: «لا مانع لدينا من سفره.»",
-      "explanation_ar": "«لا مانع لدينا من …» هي صيغة عدم الممانعة: “We have no objection to …”. وأحد الخيارات يجعل الكاتب هو المسافر."
+      "explanation_ar": "«لا مانع لدينا من …» هي صيغة عدم الممانعة: “We have no objection to …”. أما “Nothing prevents us from travelling” فتجعل الكاتب هو المسافر."
     },
     {
       "id": "Q03720",
@@ -64025,23 +64025,23 @@
       "domain": "civil",
       "domain_label": "Civil & Official Documents",
       "type": "error_spotting",
-      "question": "A date written out in words appears as «(ثمانية عشر يناير، ألفان وأربعة)». What is the problem?",
+      "question": "A date written out in words appears as «(خمسة يونيو، ألفان وعشرة)». What is the problem?",
       "options": [
         "No problem",
-        "«يناير» must be «كانون الثاني»",
+        "«يونيو» must be «حزيران»",
         "Dates must never be written in words",
-        "The day should be ordinal and the year in the genitive: «الثامن عشر من يناير عام ألفين وأربعة»"
+        "The day should be ordinal and the year in the genitive: «الخامس من يونيو عام ألفين وعشرة»"
       ],
       "answer_index": 3,
-      "answer": "The day should be ordinal and the year in the genitive: «الثامن عشر من يناير عام ألفين وأربعة»",
-      "explanation": "Days of the month take the ordinal (الثامن عشر), and the year after «عام» is genitive (ألفين). Either month name is acceptable; MSA neutrality allows يناير.",
-      "question_ar": "تاريخ مكتوب بالحروف جاء «(ثمانية عشر يناير، ألفان وأربعة)». ما المشكلة؟",
-      "explanation_ar": "يأتي يوم الشهر بالعدد الترتيبي (الثامن عشر)، والسنة بعد «عام» مجرورة (ألفين). واسما الشهر كلاهما مقبول؛ وحياد الفصحى يسمح بـ «يناير».",
+      "answer": "The day should be ordinal and the year in the genitive: «الخامس من يونيو عام ألفين وعشرة»",
+      "explanation": "Days of the month take the ordinal (الخامس), and the year after «عام» is genitive (ألفين). Either month name is acceptable; MSA neutrality allows يونيو.",
+      "question_ar": "تاريخ مكتوب بالحروف جاء «(خمسة يونيو، ألفان وعشرة)». ما المشكلة؟",
+      "explanation_ar": "يأتي يوم الشهر بالعدد الترتيبي (الخامس)، والسنة بعد «عام» مجرورة (ألفين). واسما الشهر كلاهما مقبول؛ وحياد الفصحى يسمح بـ «يونيو».",
       "options_ar": [
         "لا مشكلة",
-        "يجب أن تصير «يناير» «كانون الثاني»",
+        "يجب أن تصير «يونيو» «حزيران»",
         "لا تُكتب التواريخ بالحروف أبدًا",
-        "يجب أن يكون اليوم عددًا ترتيبيًا والسنة مجرورة: «الثامن عشر من يناير عام ألفين وأربعة»"
+        "يجب أن يكون اليوم عددًا ترتيبيًا والسنة مجرورة: «الخامس من يونيو عام ألفين وعشرة»"
       ]
     },
     {
@@ -64259,18 +64259,18 @@
       "domain": "medical",
       "domain_label": "Medical",
       "type": "best_translation",
-      "question": "Best rendering of the prescription line: «One capsule three times daily after food for 10 days»",
+      "question": "Best rendering of the prescription line: «One tablet twice daily before food for 5 days»",
       "options": [
-        "كبسولة واحدة ثلاث مرات يوميًا بعد الأكل لمدة 10 أيام",
-        "كبسولة واحدة كل ثلاثة أيام بعد الأكل لمدة 10 أيام",
-        "ثلاث كبسولات مرة واحدة يوميًا بعد الأكل لمدة 10 أيام",
-        "كبسولة واحدة ثلاث مرات يوميًا قبل الأكل لمدة 10 أيام"
+        "قرص واحد مرتين يوميًا قبل الأكل لمدة 5 أيام",
+        "قرص واحد كل يومين قبل الأكل لمدة 5 أيام",
+        "قرصان مرة واحدة يوميًا قبل الأكل لمدة 5 أيام",
+        "قرص واحد مرتين يوميًا بعد الأكل لمدة 5 أيام"
       ],
       "answer_index": 0,
-      "answer": "كبسولة واحدة ثلاث مرات يوميًا بعد الأكل لمدة 10 أيام",
-      "explanation": "Dose (one capsule), frequency (three times daily), timing (after food) and duration (10 days) must all be exact. Each wrong option changes one of them.",
-      "question_ar": "أفضل ترجمة لسطر الوصفة: «One capsule three times daily after food for 10 days»",
-      "explanation_ar": "يجب أن تكون الجرعة (كبسولة واحدة) والتكرار (ثلاث مرات يوميًا) والتوقيت (بعد الأكل) والمدة (10 أيام) دقيقة كلها؛ وكل خيار خطأ يغيّر واحدًا منها."
+      "answer": "قرص واحد مرتين يوميًا قبل الأكل لمدة 5 أيام",
+      "explanation": "Dose (one tablet), frequency (twice daily), timing (before food) and duration (5 days) must all be exact. Each wrong option changes one of them.",
+      "question_ar": "أفضل ترجمة لسطر الوصفة: «One tablet twice daily before food for 5 days»",
+      "explanation_ar": "يجب أن تكون الجرعة (قرص واحد) والتكرار (مرتين يوميًا) والتوقيت (قبل الأكل) والمدة (5 أيام) دقيقة كلها؛ وكل خيار خطأ يغيّر واحدًا منها."
     },
     {
       "id": "Q03736",
@@ -64278,18 +64278,18 @@
       "domain": "medical",
       "domain_label": "Medical",
       "type": "best_translation",
-      "question": "Best rendering of: «Kindly arrive 20 minutes before the scheduled time to complete the registration process.»",
+      "question": "Best rendering of: «Please arrive 15 minutes early to complete check-in at reception.»",
       "options": [
-        "يُرجى الحضور بعد الموعد المحدد بعشرين دقيقة لاستكمال إجراءات التسجيل.",
-        "بلطف تعال 20 دقيقة قبل الوقت المجدول لإكمال عملية التسجيل.",
-        "يُرجى الحضور قبل الموعد المحدد بعشرين ساعة لاستكمال التسجيل.",
-        "يُرجى الحضور قبل الموعد المحدد بعشرين دقيقة لاستكمال إجراءات التسجيل."
+        "يُرجى الحضور بعد الموعد بخمس عشرة دقيقة لإتمام إجراءات التسجيل في الاستقبال.",
+        "من فضلك تعال بدري 15 دقيقة عشان تخلص التسجيل.",
+        "يُرجى الحضور قبل الموعد بخمس عشرة ساعة لإتمام التسجيل.",
+        "يُرجى الحضور قبل الموعد بخمس عشرة دقيقة لإتمام إجراءات التسجيل في الاستقبال."
       ],
       "answer_index": 3,
-      "answer": "يُرجى الحضور قبل الموعد المحدد بعشرين دقيقة لاستكمال إجراءات التسجيل.",
-      "explanation": "“Kindly” = يُرجى (not بلطف). “Before the scheduled time” = قبل الموعد المحدد; options 1 and 4 change the timing.",
-      "question_ar": "أفضل ترجمة لـ: «Kindly arrive 20 minutes before the scheduled time to complete the registration process.»",
-      "explanation_ar": "«Kindly» = يُرجى (لا «بلطف»). و«before the scheduled time» = قبل الموعد المحدد؛ وخياران يغيّران التوقيت."
+      "answer": "يُرجى الحضور قبل الموعد بخمس عشرة دقيقة لإتمام إجراءات التسجيل في الاستقبال.",
+      "explanation": "“Please arrive … early” = يُرجى الحضور قبل الموعد. «بعد الموعد» and «بخمس عشرة ساعة» change the timing, and «تعال بدري … عشان» is colloquial.",
+      "question_ar": "أفضل ترجمة لـ: «Please arrive 15 minutes early to complete check-in at reception.»",
+      "explanation_ar": "«Please arrive … early» = يُرجى الحضور قبل الموعد. «بعد الموعد» و«بخمس عشرة ساعة» تغيّران التوقيت، و«تعال بدري … عشان» عامية."
     },
     {
       "id": "Q03737",
@@ -64297,18 +64297,18 @@
       "domain": "medical",
       "domain_label": "Medical",
       "type": "best_translation",
-      "question": "Best rendering of: «Patients for cardiac evaluation should avoid heavy meals 2 hours before the consultation.»",
+      "question": "Best rendering of: «Bring all your previous reports and current medicines to the appointment.»",
       "options": [
-        "على مرضى فحص القلب تجنّب الوجبات الدسمة بعد الاستشارة بساعتين.",
-        "على مرضى فحص القلب تناول وجبة ثقيلة قبل الاستشارة بساعتين.",
-        "على مرضى فحص القلب تجنّب الوجبات الثقيلة قبل الاستشارة بساعتين.",
-        "مرضى تقييم القلب لازم يبعدوا عن الأكل التقيل ساعتين."
+        "أرسِل جميع تقاريرك السابقة وأدويتك الحالية بعد الموعد.",
+        "أحضِر معك تقريرك الأخير فقط إلى الموعد.",
+        "أحضِر معك جميع تقاريرك السابقة وأدويتك الحالية إلى الموعد.",
+        "جيب كل الأوراق والأدوية معك."
       ],
       "answer_index": 2,
-      "answer": "على مرضى فحص القلب تجنّب الوجبات الثقيلة قبل الاستشارة بساعتين.",
-      "explanation": "The instruction is to avoid heavy meals in the 2 hours before the appointment. Options 1 and 2 change the timing or reverse it; option 4 is colloquial.",
-      "question_ar": "أفضل ترجمة لـ: «Patients for cardiac evaluation should avoid heavy meals 2 hours before the consultation.»",
-      "explanation_ar": "التعليمة هي تجنّب الوجبات الثقيلة في الساعتين السابقتين للموعد. خياران يغيّران التوقيت أو يعكسانه، والرابع عامي."
+      "answer": "أحضِر معك جميع تقاريرك السابقة وأدويتك الحالية إلى الموعد.",
+      "explanation": "“Bring … to the appointment” = أحضِر معك … إلى الموعد, and both “all previous reports” and “current medicines” must be kept. «أرسِل … بعد الموعد» changes the action and timing, «تقريرك الأخير فقط» drops “all”, and «جيب» is colloquial.",
+      "question_ar": "أفضل ترجمة لـ: «Bring all your previous reports and current medicines to the appointment.»",
+      "explanation_ar": "«Bring … to the appointment» = أحضِر معك … إلى الموعد، ويجب الإبقاء على «جميع التقارير السابقة» و«الأدوية الحالية». «أرسِل … بعد الموعد» تغيّر الفعل والتوقيت، و«تقريرك الأخير فقط» تُسقط «all»، و«جيب» عامية."
     },
     {
       "id": "Q03738",
@@ -64344,9 +64344,9 @@
       ],
       "answer_index": 0,
       "answer": "يُمنع استعماله أثناء الحمل.",
-      "explanation": "“Contraindicated” = must not be used (يُمنع استعماله / موانع الاستعمال). متناقض is a literal error; option 1 reverses a safety warning.",
+      "explanation": "“Contraindicated” = must not be used (يُمنع استعماله / موانع الاستعمال). متناقض is a literal error, and «يُنصح باستعماله» reverses a safety warning.",
       "question_ar": "أفضل ترجمة لتحذير النشرة: «Contraindicated in pregnancy.»",
-      "explanation_ar": "«Contraindicated» = لا يجوز استعماله (يُمنع استعماله / من موانع الاستعمال). «متناقض» خطأ حرفي، وأحد الخيارات يعكس تحذير السلامة."
+      "explanation_ar": "«Contraindicated» = لا يجوز استعماله (يُمنع استعماله / من موانع الاستعمال). «متناقض» خطأ حرفي، و«يُنصح باستعماله» تعكس تحذير السلامة."
     },
     {
       "id": "Q03740",
@@ -64354,18 +64354,18 @@
       "domain": "medical",
       "domain_label": "Medical",
       "type": "best_translation",
-      "question": "Best rendering of: «Book a follow-up appointment after two weeks.»",
+      "question": "Best rendering of: «Return for a review after one month, or earlier if symptoms worsen.»",
       "options": [
-        "احجز موعد مراجعة قبل أسبوعين.",
-        "احجز موعد مراجعة بعد أسبوعين.",
-        "احجز موعدًا كل أسبوعين.",
-        "احجز استشارة أولى بعد أسبوعين."
+        "راجِع العيادة كل شهر حتى تختفي الأعراض.",
+        "راجِع العيادة بعد شهر، أو قبل ذلك إذا ساءت الأعراض.",
+        "راجِع العيادة بعد أسبوع، أو قبل ذلك إذا ساءت الأعراض.",
+        "ارجع بعد شهر إذا الأعراض صارت أحسن."
       ],
       "answer_index": 1,
-      "answer": "احجز موعد مراجعة بعد أسبوعين.",
-      "explanation": "A follow-up visit = موعد مراجعة (موعد متابعة), once, after two weeks. The other options change the timing, the frequency, or make it a first visit.",
-      "question_ar": "أفضل ترجمة لـ: «Book a follow-up appointment after two weeks.»",
-      "explanation_ar": "زيارة المتابعة = «موعد مراجعة» (موعد متابعة)، مرة واحدة، بعد أسبوعين. والخيارات الأخرى تغيّر التوقيت أو التكرار أو تجعلها زيارة أولى."
+      "answer": "راجِع العيادة بعد شهر، أو قبل ذلك إذا ساءت الأعراض.",
+      "explanation": "A review after one month = راجِع العيادة بعد شهر; “or earlier if symptoms worsen” = أو قبل ذلك إذا ساءت الأعراض. The others change the frequency, the period or the condition, and the last is colloquial.",
+      "question_ar": "أفضل ترجمة لـ: «Return for a review after one month, or earlier if symptoms worsen.»",
+      "explanation_ar": "المراجعة بعد شهر = راجِع العيادة بعد شهر؛ و«or earlier if symptoms worsen» = أو قبل ذلك إذا ساءت الأعراض. والبقية تغيّر التكرار أو المدة أو الشرط، والأخيرة عامية."
     },
     {
       "id": "Q03741",
@@ -64423,21 +64423,21 @@
       "domain": "medical",
       "domain_label": "Medical",
       "type": "error_spotting",
-      "question": "“Patient Number: RAH-2025-102” appears in the Arabic draft as «رقم المريض: 102-2025-RAH». What is wrong?",
+      "question": "“Patient ID: MRN-2024-0457” appears in the Arabic draft as «رقم المريض: 0457-2024-MRN». What is wrong?",
       "options": [
         "No error — Arabic is right-to-left, so the code must be reversed",
-        "RAH must be transliterated",
+        "MRN must be transliterated",
         "The code must be copied exactly as in the source; the segments were reversed",
         "Patient numbers must be omitted"
       ],
       "answer_index": 2,
       "answer": "The code must be copied exactly as in the source; the segments were reversed",
       "explanation": "IDs, case numbers and codes are copied character for character in their original (left-to-right) order. Reversing them creates a different number.",
-      "question_ar": "“Patient Number: RAH-2025-102” ظهر في المسودة العربية «رقم المريض: 102-2025-RAH». ما الخطأ؟",
+      "question_ar": "ظهر “Patient ID: MRN-2024-0457” في المسودة العربية «رقم المريض: 0457-2024-MRN». ما الخطأ؟",
       "explanation_ar": "تُنقل الأرقام التعريفية وأرقام القضايا والرموز حرفًا بحرف بترتيبها الأصلي (من اليسار إلى اليمين)، وقلبها يُنتج رقمًا آخر.",
       "options_ar": [
         "لا خطأ — العربية تُكتب من اليمين فيجب قلب الرمز",
-        "يجب نقل RAH صوتيًا",
+        "يجب نقل MRN صوتيًا",
         "يجب نقل الرمز كما في الأصل تمامًا؛ وقد قُلبت أجزاؤه",
         "تُحذف أرقام المرضى"
       ]
@@ -64606,18 +64606,18 @@
       "domain": "medical",
       "domain_label": "Medical",
       "type": "register",
-      "question": "A hospital notice: “Masks are mandatory inside the hospital premises.” Best:",
+      "question": "A hospital notice: “Visitors are not permitted in the Intensive Care Unit.” Best:",
       "options": [
-        "يجب ارتداء الكمامات داخل مرافق المستشفى.",
-        "يُفضَّل ارتداء الكمامات داخل المستشفى.",
-        "لازم تلبس كمامة جوّا المستشفى.",
-        "الأقنعة إجبارية في عمارة المستشفى."
+        "لا يُسمح بالزيارة في وحدة العناية المركزة.",
+        "يُفضَّل عدم الزيارة في وحدة العناية المركزة.",
+        "الزوار ممنوعين يدخلوا العناية.",
+        "لا يُسمح بالزيارة في قسم الطوارئ."
       ],
       "answer_index": 0,
-      "answer": "يجب ارتداء الكمامات داخل مرافق المستشفى.",
-      "explanation": "“Mandatory” = يجب / إلزامي. يُفضَّل (preferable) weakens the rule; the others are colloquial or mistranslate “masks” and “premises”.",
-      "question_ar": "إعلان مستشفى: “Masks are mandatory inside the hospital premises.” الأفضل:",
-      "explanation_ar": "«Mandatory» = يجب / إلزامي. و«يُفضَّل» تُضعف القاعدة، والبقية عامية أو تخطئ في ترجمة masks وpremises."
+      "answer": "لا يُسمح بالزيارة في وحدة العناية المركزة.",
+      "explanation": "“Not permitted” is a firm rule: لا يُسمح. يُفضَّل (preferably) weakens it, the ICU is وحدة العناية المركزة (not الطوارئ), and «ممنوعين يدخلوا» is colloquial.",
+      "question_ar": "إعلان مستشفى: “Visitors are not permitted in the Intensive Care Unit.” الأفضل:",
+      "explanation_ar": "«Not permitted» قاعدة صارمة: لا يُسمح. و«يُفضَّل» تُضعفها، ووحدة ICU هي «وحدة العناية المركزة» لا «الطوارئ»، و«ممنوعين يدخلوا» عامية."
     },
     {
       "id": "Q03753",
@@ -64634,9 +64634,9 @@
       ],
       "answer_index": 1,
       "answer": "المرشّح لائق طبيًا للعمل.",
-      "explanation": "Fitness certificates use لائق طبيًا (صحيًا). Option 4 changes the meaning; the others are colloquial.",
+      "explanation": "Fitness certificates use لائق طبيًا (صحيًا). «قادر على العمل جزئيًا» changes the meaning; the others are colloquial.",
       "question_ar": "شهادة لياقة طبية: “The candidate is medically fit to work.” الأفضل:",
-      "explanation_ar": "شهادات اللياقة تستعمل «لائق طبيًا (صحيًا)». أحد الخيارات يغيّر المعنى، والبقية عامية."
+      "explanation_ar": "شهادات اللياقة تستعمل «لائق طبيًا (صحيًا)». «قادر على العمل جزئيًا» تغيّر المعنى، والبقية عامية."
     },
     {
       "id": "Q03754",
@@ -64644,18 +64644,18 @@
       "domain": "medical",
       "domain_label": "Medical",
       "type": "register",
-      "question": "A hospital notice: “Emergency patients will be given priority; your patience is appreciated.” Best:",
+      "question": "A clinic notice: “Thank you for waiting; you will be called shortly.” Best:",
       "options": [
-        "المرضى الطارئين أولاً، صبركم مقدَّر.",
-        "تُعطى الأولوية لحالات الطوارئ، ونشكر لكم صبركم.",
-        "الحالات الطارئة لها الأولوية فاصبروا علينا شوية.",
-        "حالات الطوارئ تأخذ الدور، ونطلب منكم الانتظار الطويل."
+        "شكرًا للانتظار، راح نناديك بعد شوي.",
+        "شكرًا لانتظاركم، سيتم استدعاؤكم قريبًا.",
+        "نشكركم على الانتظار الطويل الذي لا ينتهي.",
+        "شكرًا لانتظاركم، لن يتم استدعاؤكم اليوم."
       ],
       "answer_index": 1,
-      "answer": "تُعطى الأولوية لحالات الطوارئ، ونشكر لكم صبركم.",
-      "explanation": "Polite institutional wording: «تُعطى الأولوية لحالات الطوارئ، ونشكر لكم صبركم». The others are calqued, colloquial, or change the message.",
-      "question_ar": "إعلان مستشفى: “Emergency patients will be given priority; your patience is appreciated.” الأفضل:",
-      "explanation_ar": "الصياغة المؤسسية المهذبة: «تُعطى الأولوية لحالات الطوارئ، ونشكر لكم صبركم». والبقية حرفية أو عامية أو تغيّر الرسالة."
+      "answer": "شكرًا لانتظاركم، سيتم استدعاؤكم قريبًا.",
+      "explanation": "Polite institutional wording: «شكرًا لانتظاركم، سيتم استدعاؤكم قريبًا». The others are colloquial, add a complaint the source does not make, or reverse the message.",
+      "question_ar": "إعلان عيادة: “Thank you for waiting; you will be called shortly.” الأفضل:",
+      "explanation_ar": "الصياغة المؤسسية المهذبة: «شكرًا لانتظاركم، سيتم استدعاؤكم قريبًا». والبقية عامية أو تضيف شكوى لم يقلها الأصل أو تعكس الرسالة."
     },
     {
       "id": "Q03755",
@@ -64672,9 +64672,9 @@
       ],
       "answer_index": 1,
       "answer": "نشهد بأن السيد علي قد أتمّ بنجاح متطلبات الحصول على درجة البكالوريوس في العلوم.",
-      "explanation": "Degree certificates use «نشهد بأن … قد أتمّ بنجاح متطلبات …». Option 2 says “started”; option 3 changes the degree.",
+      "explanation": "Degree certificates use «نشهد بأن … قد أتمّ بنجاح متطلبات …». «بدأ» says “started”, «الماجستير» changes the degree, and the first wording is a literal calque.",
       "question_ar": "أفضل ترجمة لـ: «This is to certify that Mr. Ali has successfully completed the requirements for the degree of Bachelor of Science.»",
-      "explanation_ar": "شهادات الدرجات تستعمل «نشهد بأن … قد أتمّ بنجاح متطلبات …». أحد الخيارات يقول «بدأ»، وآخر يغيّر الدرجة."
+      "explanation_ar": "شهادات الدرجات تستعمل «نشهد بأن … قد أتمّ بنجاح متطلبات …». «بدأ» تقول «started»، و«الماجستير» تغيّر الدرجة، والصيغة الحرفية «هذا يشهد أن» ترجمة حرفية."
     },
     {
       "id": "Q03756",
@@ -64710,9 +64710,9 @@
       ],
       "answer_index": 3,
       "answer": "كانت لغة التدريس الإنجليزية.",
-      "explanation": "“Medium of instruction” = لغة التدريس. متوسط reads “medium” as average; option 3 makes English a subject instead.",
+      "explanation": "“Medium of instruction” = لغة التدريس. «متوسط» reads “medium” as average, «وسيلة» as a means, and «المادة الدراسية» makes English a subject instead.",
       "question_ar": "أفضل ترجمة لـ: «The medium of instruction was English.»",
-      "explanation_ar": "«Medium of instruction» = لغة التدريس. «متوسط» تفهم medium بمعنى المعدل، وخيار آخر يجعل الإنجليزية مادةً دراسية."
+      "explanation_ar": "«Medium of instruction» = لغة التدريس. «متوسط» تفهم medium بمعنى المعدل، و«وسيلة» بمعنى الأداة، و«المادة الدراسية» تجعل الإنجليزية مادة."
     },
     {
       "id": "Q03758",
@@ -65101,9 +65101,9 @@
       ],
       "answer_index": 2,
       "answer": "يُستحق السداد خلال 30 يومًا من تاريخ الفاتورة.",
-      "explanation": "“Due” = يُستحق (not بسبب, “due to”). The period runs from the invoice date; options 2 and 3 change it.",
+      "explanation": "“Due” = يُستحق (not بسبب, “due to”). The period runs from the invoice date; «بعد … من تاريخ الطلب» and «قبل تاريخ الفاتورة» change it.",
       "question_ar": "أفضل ترجمة لـ: «Payment is due within 30 days of the invoice date.»",
-      "explanation_ar": "«Due» = يُستحق (لا «بسبب» due to). والمدة تبدأ من تاريخ الفاتورة؛ وخياران يغيّرانها."
+      "explanation_ar": "«Due» = يُستحق (لا «بسبب» due to). والمدة تبدأ من تاريخ الفاتورة؛ و«بعد … من تاريخ الطلب» و«قبل تاريخ الفاتورة» تغيّرانها."
     },
     {
       "id": "Q03777",
@@ -65158,9 +65158,9 @@
       ],
       "answer_index": 1,
       "answer": "Prices are inclusive of VAT.",
-      "explanation": "شاملة = inclusive of. Options 1 and 3 state the opposite; option 2 is a literal calque.",
+      "explanation": "شاملة = inclusive of. “exclude VAT” and “charged separately” state the opposite; “comprehensive of added value tax” is a literal calque.",
       "question_ar": "أفضل ترجمة إنجليزية لـ: «الأسعار شاملة ضريبة القيمة المضافة»",
-      "explanation_ar": "«شاملة» = inclusive of. خياران يقولان العكس، والثالث ترجمة حرفية."
+      "explanation_ar": "«شاملة» = inclusive of. “exclude VAT” و“charged separately” تقولان العكس، و“comprehensive of added value tax” ترجمة حرفية."
     },
     {
       "id": "Q03780",
@@ -65416,9 +65416,9 @@
       ],
       "answer_index": 3,
       "answer": "رُفض الشيك (لعدم كفاية الرصيد)",
-      "explanation": "A bounced cheque = شيك مرتجع / رُفض لعدم كفاية الرصيد. Option 2 is the opposite.",
+      "explanation": "A bounced cheque = شيك مرتجع / رُفض لعدم كفاية الرصيد. «صُرف الشيك بنجاح» is the opposite; «قفز» is literal.",
       "question_ar": "“The cheque bounced.” تعني “bounced” هنا:",
-      "explanation_ar": "الشيك المرتجع = «شيك مرتجع / رُفض لعدم كفاية الرصيد». وأحد الخيارات يقول العكس."
+      "explanation_ar": "الشيك المرتجع = «شيك مرتجع / رُفض لعدم كفاية الرصيد». «صُرف الشيك بنجاح» عكس المعنى، و«قفز» ترجمة حرفية."
     },
     {
       "id": "Q03792",
@@ -65546,18 +65546,18 @@
       "domain": "civil",
       "domain_label": "Civil & Official Documents",
       "type": "best_translation",
-      "question": "A translator’s certificate: «Certified that this is a true translation of the original document in Gujarati.» Best:",
+      "question": "A translator’s certificate: «Certified that this is a true translation of the original document in Malayalam.» Best:",
       "options": [
-        "نشهد بأن هذه هي الوثيقة الأصلية المحرَّرة باللغة الغوجاراتية.",
-        "نشهد بأن هذه ترجمة مختصرة للوثيقة الأصلية المحرَّرة باللغة الغوجاراتية.",
-        "نشهد بأن هذه ترجمة مطابقة للوثيقة الأصلية المحرَّرة باللغة الغوجاراتية.",
-        "هذه ترجمة حقيقية للأصل الغوجاراتي وصادقة."
+        "نشهد بأن هذه هي الوثيقة الأصلية المحرَّرة باللغة المالايالامية.",
+        "نشهد بأن هذه ترجمة مختصرة للوثيقة الأصلية المحرَّرة باللغة المالايالامية.",
+        "نشهد بأن هذه ترجمة مطابقة للوثيقة الأصلية المحرَّرة باللغة المالايالامية.",
+        "هذه ترجمة حقيقية للأصل المالايالامي وصادقة."
       ],
       "answer_index": 2,
-      "answer": "نشهد بأن هذه ترجمة مطابقة للوثيقة الأصلية المحرَّرة باللغة الغوجاراتية.",
-      "explanation": "The translator certifies that the translation matches (مطابقة) the original. Option 1 claims it is the original; option 2 admits it is abridged.",
-      "question_ar": "إشهاد مترجم: «Certified that this is a true translation of the original document in Gujarati.» الأفضل:",
-      "explanation_ar": "يشهد المترجم بأن الترجمة «مطابقة» للأصل. وأحد الخيارات يدّعي أنها الأصل نفسه، وآخر يعترف بأنها مختصرة."
+      "answer": "نشهد بأن هذه ترجمة مطابقة للوثيقة الأصلية المحرَّرة باللغة المالايالامية.",
+      "explanation": "The translator certifies that the translation matches (مطابقة) the original. «هي الوثيقة الأصلية» claims it is the original; «ترجمة مختصرة» admits it is abridged.",
+      "question_ar": "إشهاد مترجم: «Certified that this is a true translation of the original document in Malayalam.» الأفضل:",
+      "explanation_ar": "يشهد المترجم بأن الترجمة «مطابقة» للأصل. «هي الوثيقة الأصلية» تدّعي أنها الأصل نفسه، و«ترجمة مختصرة» تعترف بأنها مختصرة."
     },
     {
       "id": "Q03799",
@@ -65565,23 +65565,23 @@
       "domain": "civil",
       "domain_label": "Civil & Official Documents",
       "type": "error_spotting",
-      "question": "A birth certificate gives “Place of birth: Rose Mary Clinic, Vastrapur”. The draft writes «عيادة الوردة مريم، فاسترابور». What is wrong?",
+      "question": "A birth certificate gives “Place of birth: Green Valley Hospital, Thrissur”. The draft writes «مستشفى الوادي الأخضر، تريشور». What is wrong?",
       "options": [
         "No error",
-        "The clinic’s name is a proper name and should be transliterated: «عيادة روز ماري»",
-        "«فاسترابور» should be translated",
-        "«عيادة» should be «مستشفى»"
+        "The hospital’s name is a proper name and should be transliterated: «مستشفى غرين فالي»",
+        "«تريشور» should be translated",
+        "«مستشفى» should be «عيادة»"
       ],
       "answer_index": 1,
-      "answer": "The clinic’s name is a proper name and should be transliterated: «عيادة روز ماري»",
-      "explanation": "Names of people, places and institutions are transliterated, not translated word by word. The worksheet’s model has «عيادة روز ماري، فاسترابور».",
-      "question_ar": "شهادة ميلاد تذكر “Place of birth: Rose Mary Clinic, Vastrapur”، وكتبت المسودة «عيادة الوردة مريم، فاسترابور». ما الخطأ؟",
-      "explanation_ar": "أسماء الأشخاص والأماكن والمؤسسات تُنقل صوتيًا ولا تُترجم كلمةً كلمة. ونموذج ورقة العمل: «عيادة روز ماري، فاسترابور».",
+      "answer": "The hospital’s name is a proper name and should be transliterated: «مستشفى غرين فالي»",
+      "explanation": "Names of people, places and institutions are transliterated, not translated word by word: «مستشفى غرين فالي، تريشور».",
+      "question_ar": "شهادة ميلاد تذكر “Place of birth: Green Valley Hospital, Thrissur”، وكتبت المسودة «مستشفى الوادي الأخضر، تريشور». ما الخطأ؟",
+      "explanation_ar": "أسماء الأشخاص والأماكن والمؤسسات تُنقل صوتيًا ولا تُترجم كلمةً كلمة: «مستشفى غرين فالي، تريشور».",
       "options_ar": [
         "لا خطأ",
-        "اسم العيادة علم يُنقل صوتيًا: «عيادة روز ماري»",
-        "يجب ترجمة «فاسترابور»",
-        "يجب أن تصير «عيادة» «مستشفى»"
+        "اسم المستشفى علم يُنقل صوتيًا: «مستشفى غرين فالي»",
+        "يجب ترجمة «تريشور»",
+        "يجب أن تصير «مستشفى» «عيادة»"
       ]
     },
     {
@@ -65609,21 +65609,21 @@
       "domain": "medical",
       "domain_label": "Medical",
       "type": "error_spotting",
-      "question": "“Loratadine 10 mg, once daily in the morning” is drafted «لوراتادين 10 ملغ، مرة واحدة يوميًا في المساء». The error:",
+      "question": "“Cetirizine 10 mg, once daily at bedtime” is drafted «سيتيريزين 10 ملغ، مرة واحدة يوميًا في الصباح». The error:",
       "options": [
         "No error",
-        "“In the morning” is «في الصباح», not «في المساء» (evening)",
+        "“At bedtime” is «قبل النوم», not «في الصباح» (in the morning)",
         "«ملغ» should be «مل»",
         "«مرة واحدة يوميًا» should be «مرتين يوميًا»"
       ],
       "answer_index": 1,
-      "answer": "“In the morning” is «في الصباح», not «في المساء» (evening)",
-      "explanation": "Timing is part of the dose instruction. Morning = الصباح; evening = المساء.",
-      "question_ar": "صيغت “Loratadine 10 mg, once daily in the morning” «لوراتادين 10 ملغ، مرة واحدة يوميًا في المساء». الخطأ:",
-      "explanation_ar": "التوقيت جزء من تعليمات الجرعة: الصباح = morning، والمساء = evening.",
+      "answer": "“At bedtime” is «قبل النوم», not «في الصباح» (in the morning)",
+      "explanation": "Timing is part of the dose instruction. At bedtime = قبل النوم; in the morning = في الصباح.",
+      "question_ar": "صيغت “Cetirizine 10 mg, once daily at bedtime” «سيتيريزين 10 ملغ، مرة واحدة يوميًا في الصباح». الخطأ:",
+      "explanation_ar": "التوقيت جزء من تعليمات الجرعة: at bedtime = «قبل النوم»، وin the morning = «في الصباح».",
       "options_ar": [
         "لا خطأ",
-        "“In the morning” = «في الصباح» لا «في المساء»",
+        "“At bedtime” = «قبل النوم» لا «في الصباح»",
         "يجب أن تصير «ملغ» «مل»",
         "يجب أن تصير «مرة واحدة يوميًا» «مرتين يوميًا»"
       ]
@@ -65672,18 +65672,18 @@
       "domain": "medical",
       "domain_label": "Medical",
       "type": "best_translation",
-      "question": "Best rendering of the advice: «Complete rest for one week; avoid smoking and spicy foods.»",
+      "question": "Best rendering of the advice: «Drink plenty of fluids and rest for three days.»",
       "options": [
-        "راحة تامة لمدة أسبوع، مع تجنّب التدخين والأطعمة الحارّة.",
-        "راحة جزئية لمدة أسبوع، مع تجنّب التدخين والأطعمة الحارّة.",
-        "راحة تامة لمدة شهر، مع تجنّب التدخين والأطعمة الحارّة.",
-        "راحة كاملة أسبوع، وابعد عن الدخان والأكل المبهّر كثير."
+        "أكثِر من شرب السوائل واسترِح لمدة ثلاثة أيام.",
+        "قلّل من شرب السوائل واسترِح لمدة ثلاثة أيام.",
+        "أكثِر من شرب السوائل واسترِح لمدة ثلاثة أسابيع.",
+        "اشرب مَي كثير وارتاح ثلاث أيام."
       ],
       "answer_index": 0,
-      "answer": "راحة تامة لمدة أسبوع، مع تجنّب التدخين والأطعمة الحارّة.",
-      "explanation": "Complete rest = راحة تامة, for one week; spicy foods = الأطعمة الحارّة. Options 1 and 2 change the instruction; option 3 is colloquial.",
-      "question_ar": "أفضل ترجمة للنصيحة: «Complete rest for one week; avoid smoking and spicy foods.»",
-      "explanation_ar": "Complete rest = «راحة تامة»، لمدة أسبوع؛ وspicy foods = «الأطعمة الحارّة». خياران يغيّران التعليمات، والثالث عامي."
+      "answer": "أكثِر من شرب السوائل واسترِح لمدة ثلاثة أيام.",
+      "explanation": "“Plenty of fluids” = أكثِر من شرب السوائل, for three days. «قلّل» reverses the advice, «أسابيع» changes the duration, and the last is colloquial.",
+      "question_ar": "أفضل ترجمة للنصيحة: «Drink plenty of fluids and rest for three days.»",
+      "explanation_ar": "«Plenty of fluids» = أكثِر من شرب السوائل، لمدة ثلاثة أيام. «قلّل» تعكس النصيحة، و«أسابيع» تغيّر المدة، والأخيرة عامية."
     },
     {
       "id": "Q03805",
@@ -65795,9 +65795,9 @@
       ],
       "answer_index": 0,
       "answer": "نأسف لإبلاغكم بأن طلبكم لم يُقبل.",
-      "explanation": "«نأسف لإبلاغكم بأن …» is the formal formula. Option 4 reverses the message; the others are literal or colloquial.",
+      "explanation": "«نأسف لإبلاغكم بأن …» is the formal formula. «بقبول طلبكم» reverses the message; the others are literal or colloquial.",
       "question_ar": "رسالة شركة: “We regret to inform you that your application was not successful.” الأفضل:",
-      "explanation_ar": "«نأسف لإبلاغكم بأن …» هي الصيغة الرسمية. وأحد الخيارات يعكس الرسالة، والبقية حرفية أو عامية."
+      "explanation_ar": "«نأسف لإبلاغكم بأن …» هي الصيغة الرسمية. «بقبول طلبكم» تعكس الرسالة، والبقية حرفية أو عامية."
     },
     {
       "id": "Q03811",
