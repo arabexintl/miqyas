@@ -21,18 +21,18 @@
       "explanation": "why the answer is correct / rationale"
     },
     "counts": {
-      "total": 3812,
+      "total": 3811,
       "by_level": {
         "easy": 1161,
         "intermediate": 2346,
-        "hard": 305
+        "hard": 304
       },
       "by_domain": {
         "Legal / Court": 864,
         "Civil & Official Documents": 518,
         "Medical": 923,
         "Education / Academic": 640,
-        "Business / Commercial": 859,
+        "Business / Commercial": 858,
         "Transliteration": 3,
         "General": 3,
         "Numbers & Formatting": 2
@@ -40,7 +40,7 @@
       "by_type": {
         "term_en_ar": 1161,
         "term_ar_en": 1161,
-        "near_synonym": 68,
+        "near_synonym": 67,
         "matching_pair": 1161,
         "best_translation": 88,
         "error_spotting": 57,
@@ -62275,25 +62275,6 @@
       "explanation": "In this register “to table” means to put forward for discussion (يطرح للنقاش). (Note: US usage can mean postpone — context matters.)",
       "question_ar": "“The board will table the proposal.” في الاستعمال الرسمي هنا تعني “table”:",
       "explanation_ar": "في هذا الأسلوب «to table» تعني الطرح للنقاش (يطرح للنقاش). (ملاحظة: في الاستعمال الأمريكي قد تعني التأجيل — السياق هو الحَكَم.)"
-    },
-    {
-      "id": "Q03636",
-      "level": "hard",
-      "domain": "business",
-      "domain_label": "Business / Commercial",
-      "type": "near_synonym",
-      "question": "“Balance sheet” versus “budget”: the balance sheet is:",
-      "options": [
-        "الموازنة التقديرية",
-        "الميزانية العمومية",
-        "كشف الحساب",
-        "خطة الإنفاق"
-      ],
-      "answer_index": 1,
-      "answer": "الميزانية العمومية",
-      "explanation": "Balance sheet = الميزانية العمومية (position at a date). A budget is الموازنة (forward plan).",
-      "question_ar": "“Balance sheet” مقابل “budget”: الـ balance sheet هي:",
-      "explanation_ar": "Balance sheet = «الميزانية العمومية» (المركز في تاريخ معين). أما Budget فهي «الموازنة» (خطة مستقبلية)."
     },
     {
       "id": "Q03637",
