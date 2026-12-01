@@ -7,7 +7,7 @@ Miqyas is Arabic-centred and grows one language pair ("track") at a time.
 
 **First track live: English ⇄ Arabic. More language pairs coming soon.**
 
-**Live:** https://arabexinternational.com/tat/ (the `/tat/` path is kept on purpose, because it is already indexed)
+**Live:** https://arabexinternational.com/miqyas/ (the `/tat/` path is kept on purpose, because it is already indexed)
 
 Miqyas is a free self-assessment tool and not an official certification.
 
@@ -63,7 +63,7 @@ register, with no country-specific bias.
 Easy is open to everyone. **Intermediate** unlocks after scoring 80% or more on
 an Easy test, and **Hard** after 80% or more on an Intermediate test.
 To open every level straight away (for example when testing a job candidate),
-send them this link: https://arabexinternational.com/tat/?all
+send them this link: https://arabexinternational.com/miqyas/?all
 
 Seven badges reward milestones: first test, five tests, an 80%+ score, a
 perfect score, all five domains, passing Hard, and 70%+ on the mixed exam.
