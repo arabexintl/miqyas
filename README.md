@@ -60,10 +60,8 @@ register, with no country-specific bias.
 
 ### Levels and badges
 
-Easy is open to everyone. **Intermediate** unlocks after scoring 80% or more on
-an Easy test, and **Hard** after 80% or more on an Intermediate test.
-To open every level straight away (for example when testing a job candidate),
-send them this link: https://arabexinternational.com/miqyas/?all
+Every level is open to everyone; Easy is marked as recommended for newcomers.
+Scoring 80% or more on a level marks it as **passed** on the progress page.
 
 Seven badges reward milestones: first test, five tests, an 80%+ score, a
 perfect score, all five domains, passing Hard, and 70%+ on the mixed exam.
